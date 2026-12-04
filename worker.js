@@ -3,7 +3,7 @@ import html from './index.html';
 const CATS={artists:5,songs:30,genres:5};
 // Accuracy is the primary factor; actual rank adds at most a 20% bonus.
 // Normalize the rank bonuses so perfect predictions total 1,000 points.
-const BUDGET={artists:500,songs:350,genres:150};
+const BUDGET={artists:300,songs:550,genres:150};
 const RANK=Object.fromEntries(Object.entries(CATS).map(([cat,count])=>{
  const bonuses=Array.from({length:count},(_,i)=>count===1?1.2:1.2-.2*i/(count-1));
  const sum=bonuses.reduce((a,b)=>a+b,0);
